@@ -1,6 +1,9 @@
 # maryland-precipitation-crashes
 CMSC 320 project studying the association between daily precipitation and reported Maryland motor vehicle crashes during 2019–2023.
 
+## Published tutorial
+https://alex-sviriduk.github.io/maryland-precipitation-crashes/
+
 
 ## Crash data (2019-2023)
 
